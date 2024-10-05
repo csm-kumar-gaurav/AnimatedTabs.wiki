@@ -1,5 +1,4 @@
-Welcome to the AnimatedTabs wiki!
-
+Welcome to the TabAnimate wiki!
 
 ## Step-by-step guide to develop HTML Skelton for below requirements-
    1. Set Web-page title: "Animated Tab Bar"
